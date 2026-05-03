@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/id/1000/800/1400",
+    "username": "alex_coast"
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/id/1001/800/1400",
+    "username": "river_lens"
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/id/1002/800/1400",
+    "username": "mono_grid"
+  },
+  {
+    "id": 4,
+    "image": "https://picsum.photos/id/1003/800/1400",
+    "username": "warm.studio"
+  },
+  {
+    "id": 5,
+    "image": "https://picsum.photos/id/1005/800/1400",
+    "username": "city.frames"
+  }
+]
